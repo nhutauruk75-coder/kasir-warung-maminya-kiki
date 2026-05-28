@@ -1,0 +1,17 @@
+{
+  "name": "kasir-warung-maminya-kiki",
+  "version": "1.0.0",
+  "description": "Aplikasi Kasir Warung Maminya Kiki",
+  "scripts": {
+    "build": "echo 'No build step needed'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^5.7.0",
+    "@capacitor/core": "^5.7.0",
+    "@capacitor-community/bluetooth-le": "^5.1.0",
+    "cordova-plugin-bluetooth-serial": "^0.4.7"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.7.0"
+  }
+}

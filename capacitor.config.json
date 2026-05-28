@@ -1,0 +1,23 @@
+{
+  "appId": "com.warungmaminyakiki.kasir",
+  "appName": "Kasir Maminya Kiki",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#f0ede8"
+  },
+  "plugins": {
+    "BluetoothLe": {
+      "displayStrings": {
+        "scanning": "Mencari printer...",
+        "cancel": "Batal",
+        "availableDevices": "Printer tersedia",
+        "noDeviceFound": "Tidak ada printer ditemukan"
+      }
+    }
+  }
+}
